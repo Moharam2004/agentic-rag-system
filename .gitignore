@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets & local data
+.env
+qdrant_storage/
+
+# IDE & OS
+.vscode/
+.DS_Store
